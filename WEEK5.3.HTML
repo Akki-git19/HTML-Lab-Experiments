@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Armstrong Number</title>
+</head>
+<body>
+    <h2>Armstrong Number Checking</h2>
+
+    <script>
+        let n = parseInt(prompt("Enter a number:"));
+
+        let original = n;
+        let sum = 0;
+        let digits = n.toString().length;
+
+        while (n > 0) {
+            let rem = n % 10;
+
+            sum = sum + Math.pow(rem, digits);
+
+            n = Math.floor(n / 10);
+        }
+
+        if (sum == original && original >= 0) {
+            alert(original + " is an Armstrong Number");
+        }
+        else {
+            alert(original + " is Not an Armstrong Number");
+        }
+    </script>
+</body>
+</html>
